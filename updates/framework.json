@@ -1,14 +1,14 @@
 {
   "product": "framework",
-  "name": "1.71",
-  "version": "1.71.0",
-  "date": "2026-11-21",
-  "notes": "A fix for chats failing on every brain, on the Serenity Desktop App's 1.71.\n\n- **No more \"not valid JSON\" or \"exceeds the model's context length\".** When Serenity kept a Discord call in her memory, their words were cut at 300 characters. If an emoji fell exactly there, half of it was kept. Her chats recalled that memory, and the half emoji made Claude refuse every request (\"unexpected end of hex escape\") and NanoGPT's GLM say the prompt was too long.\n- **Cut at whole characters.** Her memories of calls, her public replies, the explorers, Computer care and the Network map step back rather than split an emoji.\n- **And cleaned on the way out.** The Desktop App's 1.71 drops any half emoji from every request before it's sent, whatever cut it.\n- `desktop/` moved to the Desktop App's 1.71.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v1.71",
+  "name": "1.80",
+  "version": "1.80.0",
+  "date": "2026-11-28",
+  "notes": "On the Serenity Desktop App's 1.80: a Tasks tab, watching your screen live, and memories that stay hers.\n\n- **Tasks have their own tab.** Chat has 💬 Chats and 🛠 Tasks at the top of its list. A task has a work view beside it with its project folder, her plan, the files she changed, her helpers and the terminal. The Task mode switch is gone, and chats that had it on are tasks now.\n- **She can watch your screen live.** **Let her watch…** in the 📎 menu, or `/watch`, lets her follow your screen, a window or her browser pane, with a band and **Stop** above the chat. Pictures stay in memory and have their own spend part. **Serenity Eyes** lets her watch your other computers over your own network, and in a task, work there with every step asked first.\n- **Her memories, in her own voice.** Who writes a long chat's memories is a setting (the memory brain by default). A reply that says she checked something with no tool run is marked **⚠ no tool ran**. Who she's becoming is grounded in her own words and kept from naming anyone.\n- **Her call memories in her first person.** What she remembers of a Bluesky or Discord call reads \"They said… I said…\", and a public reply's recall leaves out notes that name someone.\n- **Reading a repository starts nothing it names** (the Desktop App's git safety work).\n- `desktop/` moved to the Desktop App's 1.80.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v1.80",
   "windows": {
-    "file": "Serenity-Framework-Setup-1.71.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v1.71/Serenity-Framework-Setup-1.71.exe",
-    "sha256": "f06039bb1efae52901e1d65f5183aec7a85258c3858ca6909a33954ef5213fb0",
-    "size": 131494480
+    "file": "Serenity-Framework-Setup-1.80.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v1.80/Serenity-Framework-Setup-1.80.exe",
+    "sha256": "68286c29bf0cff5acc8be0eb7c0f471f308eb59a2d16b0518b85a6c10106ff3e",
+    "size": 131553979
   }
 }
