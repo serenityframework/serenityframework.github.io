@@ -1,14 +1,14 @@
 {
   "product": "desktop",
-  "name": "1.82",
-  "version": "1.82.0",
+  "name": "1.83",
+  "version": "1.83.0",
   "date": "2026-11-29",
-  "notes": "She can ask to watch, and the skip-permissions warning can get out of the way.\n\n- **She can ask to watch your screen.** When seeing it would help, she asks with a card that says what she'd watch (your screen, a window, her browser pane, or a computer paired with Serenity Eyes) and why. Only your **Allow** starts it, every time, even with asking off or skip permissions on. **No** starts nothing, and she won't ask again unless you bring it up. If what she named isn't clear (two windows with the same name, say), Allow opens the picker and you choose. She never sees your windows' names.\n- **She can stop watching herself** once she no longer needs to see it. The 👁 band's Stop still works as before.\n- **The skip-permissions warning can shrink.** Its **–** button folds it to one line, \"⚠ Skip permissions is on in this task.\", with **Turn it off** still there and **Show** to open it again. It stays folded for that task, and comes back in full if you also tick \"…on the internet too\".",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v1.82",
+  "notes": "Pair your other computers over SSH, and their helper only runs while she watches.\n\n- **Pair over SSH instead of a code.** In Settings → Utilities → Watching, type the computer's SSH host (the ones in your SSH config are suggested) and press **Pair over SSH**. Serenity uses your own SSH login, with your keys, to copy Serenity Eyes there and pair it. You say yes here, after checking the key it shows, and nothing asks on that computer. It needs a key login (no password prompt), Node 20 or later on that computer, and ssh to know its host key already (connect once in a terminal first). Its address has to be on your own network, Tailscale included.\n- **Its helper sleeps between watches.** When you watch a computer paired this way, Serenity starts its helper over SSH in your signed-in desktop there, reached only through that SSH connection, so no port opens on that computer. When watching ends, the helper goes back to sleep. On Windows it starts through a one-time scheduled task that's removed as soon as the helper is running.\n- Pairing with a code works as before.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v1.83",
   "windows": {
-    "file": "Serenity-Setup-1.82.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v1.82/Serenity-Setup-1.82.exe",
-    "sha256": "6f5f82976d991393d8595ec4941f42d17c6e8a1c21bf724bbf2a204f85a017a8",
-    "size": 131300479
+    "file": "Serenity-Setup-1.83.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v1.83/Serenity-Setup-1.83.exe",
+    "sha256": "4d9b0ea08ca8cdf88fdbcdb939ec6f74f2365175668192ea80cc9ab8d2c68809",
+    "size": 131307492
   }
 }
