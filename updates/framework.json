@@ -1,14 +1,14 @@
 {
   "product": "framework",
-  "name": "1.83",
-  "version": "1.83.0",
+  "name": "1.84",
+  "version": "1.84.0",
   "date": "2026-11-29",
-  "notes": "Pair your other computers over SSH, on the Serenity Desktop App's 1.83.\n\n- **Pair over SSH instead of a code.** In Settings → Utilities → Watching, type the computer's SSH host and press **Pair over SSH**. Serenity uses your own SSH login to copy Serenity Eyes there and pair it. You say yes here, and nothing asks on that computer. It needs a key login, Node 20 or later there, and ssh to know its host key already.\n- **Its helper sleeps between watches.** Watching a computer paired this way starts its helper over SSH in your signed-in desktop there, reached only through that SSH connection. It goes back to sleep when watching ends.\n- `desktop/` moved to the Desktop App's 1.83.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v1.83",
+  "notes": "Serenity Eyes keeps its pairings, on the Serenity Desktop App's 1.84.\n\n- **The helper never throws away its key.** If the Serenity Eyes helper on another computer found its key file unreadable, it made a new key and saved over the old one, which quietly unpaired every app there. A byte-order mark from Windows PowerShell was enough to cause it. That's fine now, and a file it truly can't read is left alone, with a message saying how to fix it.\n- **A failed start over SSH says why**, in words, instead of PowerShell's raw progress output.\n- `desktop/` moved to the Desktop App's 1.84.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v1.84",
   "windows": {
-    "file": "Serenity-Framework-Setup-1.83.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v1.83/Serenity-Framework-Setup-1.83.exe",
-    "sha256": "6e86f2572e676eb2d9477dfd80535c936581942da826716abc9a9d749f182ccc",
-    "size": 131564321
+    "file": "Serenity-Framework-Setup-1.84.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v1.84/Serenity-Framework-Setup-1.84.exe",
+    "sha256": "76f9834d783ec4833158773765cc17f2917d626a91d9ec695284142e31f2f7e9",
+    "size": 131564696
   }
 }
