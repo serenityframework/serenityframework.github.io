@@ -1,14 +1,14 @@
 {
   "product": "desktop",
-  "name": "1.83",
-  "version": "1.83.0",
+  "name": "1.84",
+  "version": "1.84.0",
   "date": "2026-11-29",
-  "notes": "Pair your other computers over SSH, and their helper only runs while she watches.\n\n- **Pair over SSH instead of a code.** In Settings → Utilities → Watching, type the computer's SSH host (the ones in your SSH config are suggested) and press **Pair over SSH**. Serenity uses your own SSH login, with your keys, to copy Serenity Eyes there and pair it. You say yes here, after checking the key it shows, and nothing asks on that computer. It needs a key login (no password prompt), Node 20 or later on that computer, and ssh to know its host key already (connect once in a terminal first). Its address has to be on your own network, Tailscale included.\n- **Its helper sleeps between watches.** When you watch a computer paired this way, Serenity starts its helper over SSH in your signed-in desktop there, reached only through that SSH connection, so no port opens on that computer. When watching ends, the helper goes back to sleep. On Windows it starts through a one-time scheduled task that's removed as soon as the helper is running.\n- Pairing with a code works as before.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v1.83",
+  "notes": "A computer's Serenity Eyes helper keeps its pairings, and a failed start over SSH says why.\n\n- **The helper never throws away its key.** If the helper on another computer found its key file unreadable, it made a new key and saved over the old one, which quietly unpaired every app there. A byte-order mark that Windows PowerShell adds to files was enough to cause it. A byte-order mark is fine now, and a file it truly can't read is left alone, with a message saying how to fix it.\n- **A failed start over SSH says why.** When starting the helper on a Windows computer failed, Serenity showed PowerShell's raw progress output instead of the error. It now shows the error in words.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v1.84",
   "windows": {
-    "file": "Serenity-Setup-1.83.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v1.83/Serenity-Setup-1.83.exe",
-    "sha256": "4d9b0ea08ca8cdf88fdbcdb939ec6f74f2365175668192ea80cc9ab8d2c68809",
-    "size": 131307492
+    "file": "Serenity-Setup-1.84.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v1.84/Serenity-Setup-1.84.exe",
+    "sha256": "a5acf4b1a6f9ced6dd205d15df2fcc4c8cbd6cc8b7c065840cbaafb66301a88c",
+    "size": 131307831
   }
 }
