@@ -1,14 +1,14 @@
 {
   "product": "framework",
-  "name": "1.81",
-  "version": "1.81.0",
-  "date": "2026-11-28",
-  "notes": "The Vault's copies that really copy and clears that really clear, on the Serenity Desktop App's 1.81.\n\n- **Its timed clear empties the clipboard.** When the time was up, the Vault checked that your secret was still on the clipboard, but didn't check that clearing worked, so a password or key could stay there. Now the clear counts only once the clipboard reads back empty. If the clipboard can't be read, it's emptied anyway. Anything you copied since is still left alone.\n- **Copy says so when it didn't copy.** The Vault's Copy reads the clipboard back before it shows \"Copied\", and tries again if the text isn't there.\n- **Copy public key** in the Vault section is checked the same way.\n- **Quitting empties it.** A secret still waiting to be cleared is cleared before the app closes.\n- `desktop/` moved to the Desktop App's 1.81, so copying in chats is checked too.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v1.81",
+  "name": "1.82",
+  "version": "1.82.0",
+  "date": "2026-11-29",
+  "notes": "She can ask to watch, on the Serenity Desktop App's 1.82.\n\n- **She can ask to watch your screen.** When seeing it would help, she asks with a card that says what she'd watch (your screen, a window, her browser pane, or a computer paired with Serenity Eyes) and why. Only your **Allow** starts it, every time, even with asking off or skip permissions on. **No** starts nothing. If what she named isn't clear, Allow opens the picker and you choose, and she never sees your windows' names. She can stop watching herself, too.\n- **The skip-permissions warning can shrink** to one line with its **–** button, keeping **Turn it off**, with **Show** to open it again.\n- `desktop/` moved to the Desktop App's 1.82.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v1.82",
   "windows": {
-    "file": "Serenity-Framework-Setup-1.81.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v1.81/Serenity-Framework-Setup-1.81.exe",
-    "sha256": "044871050039bd50fe0df0b98dbc5e804e8a43892c6eb173559b9f7fad66d594",
-    "size": 131555362
+    "file": "Serenity-Framework-Setup-1.82.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v1.82/Serenity-Framework-Setup-1.82.exe",
+    "sha256": "5eb8104445666113f71452f745f51c1f00891ff94f9d3054d29825dcb89df5b4",
+    "size": 131558606
   }
 }
