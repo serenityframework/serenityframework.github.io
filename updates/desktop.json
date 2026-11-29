@@ -1,14 +1,14 @@
 {
   "product": "desktop",
-  "name": "1.81",
-  "version": "1.81.0",
-  "date": "2026-11-28",
-  "notes": "Copying that really copies.\n\n- **\"Copied ✓\" means it's on your clipboard.** On Windows a copy could show \"Copied ✓\" before the text was there, and now and then it never got there at all, so pasting gave you whatever you'd copied before. Every Copy now checks the clipboard and tries again if the text isn't there yet, and says it couldn't copy if it still isn't. That covers the Copy buttons on messages and code, `/copy`, a doc's Copy, Copy link in the right-click menus, and a Bluesky password.\n- **A Bluesky password copied from Settings is cleared after a minute again.** That clear never actually ran, so the password stayed on your clipboard until you copied something else.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v1.81",
+  "name": "1.82",
+  "version": "1.82.0",
+  "date": "2026-11-29",
+  "notes": "She can ask to watch, and the skip-permissions warning can get out of the way.\n\n- **She can ask to watch your screen.** When seeing it would help, she asks with a card that says what she'd watch (your screen, a window, her browser pane, or a computer paired with Serenity Eyes) and why. Only your **Allow** starts it, every time, even with asking off or skip permissions on. **No** starts nothing, and she won't ask again unless you bring it up. If what she named isn't clear (two windows with the same name, say), Allow opens the picker and you choose. She never sees your windows' names.\n- **She can stop watching herself** once she no longer needs to see it. The 👁 band's Stop still works as before.\n- **The skip-permissions warning can shrink.** Its **–** button folds it to one line, \"⚠ Skip permissions is on in this task.\", with **Turn it off** still there and **Show** to open it again. It stays folded for that task, and comes back in full if you also tick \"…on the internet too\".",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v1.82",
   "windows": {
-    "file": "Serenity-Setup-1.81.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v1.81/Serenity-Setup-1.81.exe",
-    "sha256": "6fd9cadbc35a76d78ae96187e6528b4a9a8d75a9db61d54c1caf1c9dd60ed091",
-    "size": 131297060
+    "file": "Serenity-Setup-1.82.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v1.82/Serenity-Setup-1.82.exe",
+    "sha256": "6f5f82976d991393d8595ec4941f42d17c6e8a1c21bf724bbf2a204f85a017a8",
+    "size": 131300479
   }
 }
