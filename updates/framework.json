@@ -1,14 +1,14 @@
 {
   "product": "framework",
-  "name": "1.84",
-  "version": "1.84.0",
-  "date": "2026-11-29",
-  "notes": "Serenity Eyes keeps its pairings, on the Serenity Desktop App's 1.84.\n\n- **The helper never throws away its key.** If the Serenity Eyes helper on another computer found its key file unreadable, it made a new key and saved over the old one, which quietly unpaired every app there. A byte-order mark from Windows PowerShell was enough to cause it. That's fine now, and a file it truly can't read is left alone, with a message saying how to fix it.\n- **A failed start over SSH says why**, in words, instead of PowerShell's raw progress output.\n- `desktop/` moved to the Desktop App's 1.84.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v1.84",
+  "name": "1.90",
+  "version": "1.90.0",
+  "date": "2026-12-01",
+  "notes": "She can work in apps you allow on your other computers, on the Serenity Desktop App's 1.90.\n\n- **Apps she can use.** In a task where you're letting her watch one of your other computers, the first step in an app asks you, with **Always allow** for it. In an app you've allowed, her steps run without asking. Allowed apps are listed under each computer in Settings → Utilities → Watching, with Remove.\n- **Limits by kind, whatever you allow:** Serenity, sign-in prompts, password managers, remote desktops and admin tools are never hers; in web browsers she can only look; in terminals, code editors, file managers and settings she can only click once and scroll. She never types into a password field.\n- **On Claude when you have a key:** those turns go to Claude's own computer use (Sonnet 5.5, or Opus 5.5 in Settings), with the chat's brain as the fallback.\n- More she can do there (zoom, drag and more), and two fixes: no console window from the helper started over SSH, and an app whose accessibility doesn't answer can't freeze watching.\n- `desktop/` moved to the Desktop App's 1.90.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v1.90",
   "windows": {
-    "file": "Serenity-Framework-Setup-1.84.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v1.84/Serenity-Framework-Setup-1.84.exe",
-    "sha256": "76f9834d783ec4833158773765cc17f2917d626a91d9ec695284142e31f2f7e9",
-    "size": 131564696
+    "file": "Serenity-Framework-Setup-1.90.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v1.90/Serenity-Framework-Setup-1.90.exe",
+    "sha256": "f67f53888ebc1232b11acdf59346b98ec27767b0d041946df3bd9330ccc58bcf",
+    "size": 131580739
   }
 }
