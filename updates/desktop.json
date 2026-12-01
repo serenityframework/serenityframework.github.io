@@ -1,14 +1,14 @@
 {
   "product": "desktop",
-  "name": "1.84",
-  "version": "1.84.0",
-  "date": "2026-11-29",
-  "notes": "A computer's Serenity Eyes helper keeps its pairings, and a failed start over SSH says why.\n\n- **The helper never throws away its key.** If the helper on another computer found its key file unreadable, it made a new key and saved over the old one, which quietly unpaired every app there. A byte-order mark that Windows PowerShell adds to files was enough to cause it. A byte-order mark is fine now, and a file it truly can't read is left alone, with a message saying how to fix it.\n- **A failed start over SSH says why.** When starting the helper on a Windows computer failed, Serenity showed PowerShell's raw progress output instead of the error. It now shows the error in words.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v1.84",
+  "name": "1.90",
+  "version": "1.90.0",
+  "date": "2026-12-01",
+  "notes": "She can work in apps you allow on your other computers, and on Claude when you have a Claude key.\n\n- **Apps she can use.** In a task where you're letting her watch one of your other computers, each step she takes there is in one app. The first step in an app asks you, with **Always allow** for it (like \"Always allow Notepad on S2\"). In an app you've allowed, her steps run without asking. She can also ask for a few apps at once, and you tick which. Allowed apps are listed under each computer in Settings → Utilities → Watching, with Remove.\n- **Some apps have limits, whatever you allow.** Serenity, sign-in and permission prompts, password managers, remote desktops and admin tools are never hers. In web browsers she can only look (she has her own browser for the web). In terminals, code editors, file managers and settings she can only click once and scroll. She still never types into a password, payment or one-time-code field, and terms and CAPTCHAs stay yours.\n- **Checked on that computer.** Every step names the app it's for, and Serenity Eyes checks that app is the one there right before it clicks or types. If another window got in the way, nothing happens.\n- **More she can do there:** zoom into part of the screen to read small text, drag, double, triple and middle clicks, hold keys, scroll sideways, and wait.\n- **On Claude when you have a key.** Those turns go to Claude's own computer use (Claude Sonnet 5.5, or Opus 5.5 in Settings), which is trained to work from screenshots, with the chat's own brain as the fallback. The reply says \"(for computer use)\".\n- **Fixes:** started over SSH, the helper no longer opens a console window in front of what you're doing, and an app whose accessibility doesn't answer (an HTA, for one) can't freeze watching any more.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v1.90",
   "windows": {
-    "file": "Serenity-Setup-1.84.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v1.84/Serenity-Setup-1.84.exe",
-    "sha256": "a5acf4b1a6f9ced6dd205d15df2fcc4c8cbd6cc8b7c065840cbaafb66301a88c",
-    "size": 131307831
+    "file": "Serenity-Setup-1.90.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v1.90/Serenity-Setup-1.90.exe",
+    "sha256": "ed58af63aa9b12fd596e5af728216e1910f50837d4f6451035f7b96caa023755",
+    "size": 131324980
   }
 }
