@@ -1,14 +1,14 @@
 {
   "product": "framework",
-  "name": "2.00",
-  "version": "2.0.0",
-  "date": "2026-12-01",
-  "notes": "Name a computer in a task, and she works on it, on the Serenity Desktop App's 2.00.\n\n- **Name it and she starts.** In a task chat, say which computer (\"work on S2\", \"do this on this PC\"). Her first step there starts it with nothing asking; apps there still need your OK the first time.\n- **It keeps going while you're away.** It carries on when you hide Serenity, switch chats or lock this PC, and ends on Stop, sleep, the spending limit, or 10 minutes after her last reply.\n- **This PC, while you're away:** turn it on in Settings → Utilities → Watching. She works on it only after you've left it alone for a while, and stops the moment you're back or it locks.\n- **VMs in the background:** pair a VM over SSH as an account that signs in by itself on its own console, and she can work there with nobody connected.\n- Fixes for pairing over SSH as a standard or local account, a name of its own for the same computer paired as a second account, and Windows' privacy-choice and sign-in pages are never hers.\n- `desktop/` moved to the Desktop App's 2.00.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v2.00",
+  "name": "2.10",
+  "version": "2.10.0",
+  "date": "2026-12-07",
+  "notes": "Goals and loops in tasks, and emoji by name, on the Serenity Desktop App's 2.10.\n\n- **Goals.** In a task, give her a goal with 🎯 beside the message box or `/goal make the tests pass`. She keeps working, one reply at a time, until a separate check reads what her steps actually showed and agrees it's met.\n- **Loops.** `/loop every 30m …`, `/loop weekdays 8:00 …`, `/loop until done every 1h …` or `/loop her pace …`: the same thing again on a schedule, each run seeing only what to do, her last few summaries and her plan.\n- **You start them.** She can suggest one on a card, and nothing starts until you press Start. A band on the task has Pause, Resume, Run now, Edit and Stop; limits on rounds, spend and time pause it, and you get a notification when it's met, stuck, out of a limit or waiting on you. Defaults are in Settings → Tasks → Goals and loops.\n- **Emoji by name:** type `:ey` for a list of matching emoji, and a finished `:eyes:` turns into 👀.\n- Fixes: Serenity Eyes starts at normal priority over SSH, so a busy computer no longer looks like nobody's signed in, and saving a chat on Windows tries again for a moment when the file is busy.\n- `desktop/` moved to the Desktop App's 2.10.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v2.10",
   "windows": {
-    "file": "Serenity-Framework-Setup-2.00.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v2.00/Serenity-Framework-Setup-2.00.exe",
-    "sha256": "5d408ebfbf8e69a23c3c95ad01eb72e35185c5f97b947c059fde230b1a646a81",
-    "size": 131586450
+    "file": "Serenity-Framework-Setup-2.10.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v2.10/Serenity-Framework-Setup-2.10.exe",
+    "sha256": "6bcf0f56c267751a9ebaed67399e75402373bf2e1331160a6ef5b1f58082db3f",
+    "size": 131609541
   }
 }
