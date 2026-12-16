@@ -1,14 +1,14 @@
 {
   "product": "desktop",
-  "name": "2.10",
-  "version": "2.10.0",
-  "date": "2026-12-07",
-  "notes": "Goals and loops in tasks, and emoji by name in the message box.\n\n- **Goals.** In a task, give her a goal with 🎯 beside the message box or `/goal make the tests pass`. She keeps working, one reply at a time, until a separate check reads what her steps actually showed and agrees it's met. If the check isn't convinced, she gets its reason and keeps going. If she's stuck, the goal pauses and she says why.\n- **Loops.** Have her do something again and again: `/loop every 30m check the build`, `/loop weekdays 8:00 summarise new issues`, `/loop until done every 1h get the deploy green`, or `/loop her pace keep the wiki tidy`, where she says when to come back. Each run sees only what to do, her last few summaries and her plan, so a loop stays quick and cheap.\n- **You start them.** She can suggest a goal or loop on a card, with Start, Edit and No thanks; nothing starts until you press Start. A band at the top of the task shows where it is and what it's spent, with Pause, Resume, Run now, Edit and Stop, and the Tasks list marks tasks that have one.\n- **Limits.** A goal stops at its rounds, spend or time (10, $2 and 2 hours unless you change them), and a loop at its runs or spend for the day (24 and $2). Reaching one pauses it, and Resume gives it a bit more. Your spending limits still apply, and goal checks are counted on their own in Spend.\n- **When she needs you.** If a step needs your answer during a goal or loop, it waits and you get a notification. A card nobody answers counts as Skip after a while, and the run pauses. Every rule about what asks stays the same. The defaults and which notifications you get are in Settings → Tasks → Goals and loops. Goals and loops run while Serenity is open, in the tray too.\n- **Emoji by name.** Type a colon and two letters (`:ey`) for a list of matching emoji, your own included: arrows move, Enter or Tab puts one in. A finished name like `:eyes:` turns into 👀 as you type. Your own emoji stay as `:name:`, and nothing changes inside code, links or times like 10:30:00.\n- **Fixes:** Serenity Eyes now starts at normal priority over SSH and waits longer, so a busy computer no longer looks like nobody is signed in, and when it really is too busy she says so. Saving a chat on Windows tries again for a moment if the file is busy.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v2.10",
+  "name": "2.11",
+  "version": "2.11.0",
+  "date": "2026-12-16",
+  "notes": "Your chats and her memories survive a crash.\n\n- **Saved safely.** Every file Serenity keeps for you and her (her notes and inner life, your chats, settings and keys) is now forced onto the disk before it replaces the old one, and the version before is kept as a backup. A crash or power cut at the wrong moment can no longer leave a file empty or full of zeros.\n- **One damaged file can't stop her.** If a file was damaged anyway, she uses its backup and carries on, keeps the damaged copy beside it, and tells you with a notification. Before, a damaged file could leave the window dark, with no chats and no buttons that worked.\n- **Her journal** keeps every entry when a crash cuts the last one off.\n- **Privacy:** deleting a chat, or having her forget someone, removes their backups too, and your API keys keep no backup at all, so a key you remove is gone.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v2.11",
   "windows": {
-    "file": "Serenity-Setup-2.10.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v2.10/Serenity-Setup-2.10.exe",
-    "sha256": "fb4d327154247a82e5a83a116668add5cd5c2562315171a4f93d0e7ba80ec55a",
-    "size": 131359296
+    "file": "Serenity-Setup-2.11.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v2.11/Serenity-Setup-2.11.exe",
+    "sha256": "4bd8cd25b60bd9df5d04a6f1c35335866c907867d8c04fc5b3a3c2993c851ebc",
+    "size": 131362251
   }
 }
