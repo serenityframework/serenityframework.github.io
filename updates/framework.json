@@ -1,14 +1,14 @@
 {
   "product": "framework",
-  "name": "2.12",
-  "version": "2.12.0",
+  "name": "2.13",
+  "version": "2.13.0",
   "date": "2026-12-16",
-  "notes": "The Framework's own files survive a crash too, still on the Serenity Desktop App's 2.11.\n\n- **Saved safely.** Section choices, Computer care, the Network map and her presence on Bluesky and Discord are forced onto the disk before they replace the old ones, with the version before kept as a backup. If one is damaged anyway, the backup is used, the damaged copy is kept, and you're told with a notification. Before, a damaged file read as empty and the next save wrote that over it.\n- **The Hub's files** (keys, configs, the journal, Focus and Games) keep their own format and the Hub's dated backups, and are now forced onto the disk too. A damaged Focus file is left alone instead of being read as empty and written over.\n- The Proxmox file, which holds an encrypted secret, keeps no backup.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v2.12",
+  "notes": "A card nobody answers no longer holds up her reply, on the Serenity Desktop App's 2.12.\n\n- **She moves on.** A card that gets no answer for 10 minutes counts as Skip, and her reply carries on, instead of waiting for hours.\n- **She knows you didn't answer.** She's told you may be away, not that you said no, and says what she was waiting for.\n- Set the minutes in Settings → Tasks → When you're away (0 waits as long as it takes).\n- `desktop/` moved to the Desktop App's 2.12.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/framework-v2.13",
   "windows": {
-    "file": "Serenity-Framework-Setup-2.12.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v2.12/Serenity-Framework-Setup-2.12.exe",
-    "sha256": "5f7be41fbd92a63ac53f446907c0f1ac5b4c9d692daf12efb1615a24e8f08ef2",
-    "size": 131613379
+    "file": "Serenity-Framework-Setup-2.13.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/framework-v2.13/Serenity-Framework-Setup-2.13.exe",
+    "sha256": "47de7b57eb86479d399b937490c3e076ed1426b9ab7397040cf184d80a3611ae",
+    "size": 131614082
   }
 }

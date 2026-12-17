@@ -1,14 +1,14 @@
 {
   "product": "desktop",
-  "name": "2.11",
-  "version": "2.11.0",
+  "name": "2.12",
+  "version": "2.12.0",
   "date": "2026-12-16",
-  "notes": "Your chats and her memories survive a crash.\n\n- **Saved safely.** Every file Serenity keeps for you and her (her notes and inner life, your chats, settings and keys) is now forced onto the disk before it replaces the old one, and the version before is kept as a backup. A crash or power cut at the wrong moment can no longer leave a file empty or full of zeros.\n- **One damaged file can't stop her.** If a file was damaged anyway, she uses its backup and carries on, keeps the damaged copy beside it, and tells you with a notification. Before, a damaged file could leave the window dark, with no chats and no buttons that worked.\n- **Her journal** keeps every entry when a crash cuts the last one off.\n- **Privacy:** deleting a chat, or having her forget someone, removes their backups too, and your API keys keep no backup at all, so a key you remove is gone.",
-  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v2.11",
+  "notes": "A card nobody answers no longer holds up her reply.\n\n- **She moves on.** If she's waiting on a card (a command to run, a site to read, a picture to make) and nobody answers for 10 minutes, it counts as Skip and her reply carries on. Before, a card could hold her reply for hours.\n- **She knows you didn't answer.** She's told nobody answered and you may be away, not that you said no, and she says what she was waiting for, so you can ask her to try again.\n- **Your choice:** Settings → Tasks → When you're away sets the minutes, and 0 waits as long as it takes. Goals and loops keep their own limits.",
+  "page": "https://github.com/serenityframework/serenityframework.github.io/releases/tag/desktop-v2.12",
   "windows": {
-    "file": "Serenity-Setup-2.11.exe",
-    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v2.11/Serenity-Setup-2.11.exe",
-    "sha256": "4bd8cd25b60bd9df5d04a6f1c35335866c907867d8c04fc5b3a3c2993c851ebc",
-    "size": 131362251
+    "file": "Serenity-Setup-2.12.exe",
+    "url": "https://github.com/serenityframework/serenityframework.github.io/releases/download/desktop-v2.12/Serenity-Setup-2.12.exe",
+    "sha256": "32e14ea20a0100cce94276f38353ca443a8b47ab50e36fbd4a2a32a3b55e00f0",
+    "size": 131363479
   }
 }
